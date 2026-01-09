@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generative AI Knowledge Hub</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',
+                            primary: '#3b82f6',
+                            secondary: '#8b5cf6',
+                            accent: '#06b6d4',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #8b5cf6, #06b6d4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .hero-bg {
+            background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.1) 0%, rgba(0, 0, 0, 0) 50%);
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold gradient-text">GenAI Hub</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#history"
+                            class="hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">ประวัติ
+                            AI</a>
+                        <a href="#education"
+                            class="hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">การเรียนการสอน</a>
+                        <a href="#tools"
+                            class="hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">เครื่องมือ</a>
+                        <a href="#infographics"
+                            class="hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">อินโฟกราฟิก</a>
+                        <a href="#lesson-plans"
+                            class="hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">แผนการสอน</a>
+                        <a href="#image-gen"
+                            class="hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">สร้างภาพ</a>
+                        <a href="#quiz"
+                            class="bg-brand-primary hover:bg-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors text-white shadow-lg shadow-blue-500/30">แบบทดสอบ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center hero-bg overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- Animated background elements could go here -->
+            <div
+                class="absolute top-20 left-20 w-72 h-72 bg-purple-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float">
+            </div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-blue-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float"
+                style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                เข้าสู่โลกแห่ง <br />
+                <span class="gradient-text">ดิจิทัลปัญญาประดิษฐ์แบบรู้สร้าง</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-10 font-light">
+                Generative AI: พลิกโฉมการเรียนรู้ สร้างสรรค์ไร้ขีดจำกัด
+            </p>
+            <a href="#history"
+                class="bg-brand-primary hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-full text-lg transition-all transform hover:scale-105 shadow-lg shadow-blue-500/30">
+                เริ่มต้นเรียนรู้
+            </a>
+        </div>
+    </section>
+
+    <!-- 1. History of AI -->
+    <section id="history" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center"><span
+                    class="border-b-4 border-brand-secondary pb-2">ประวัติปัญญาประดิษฐ์</span></h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 space-y-6 text-gray-300">
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-brand-primary">
+                        <h3 class="text-xl font-bold text-white mb-2">ยุคเริ่มต้น (1950s)</h3>
+                        <p>Alan Turing ตั้งคำถามว่า "เครื่องจักรคิดได้หรือไม่?" และการถือกำเนิดของคำว่า "Artificial
+                            Intelligence" ในปี 1956</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-brand-secondary">
+                        <h3 class="text-xl font-bold text-white mb-2">ยุค Machine Learning (1980s-2000s)</h3>
+                        <p>คอมพิวเตอร์เริ่มเรียนรู้จากข้อมูล ไม่ใช่แค่ทำตามกฎที่ตั้งไว้
+                            ระบบเริ่มมีความสามารถในการจดจำแพทเทิร์น</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-brand-accent">
+                        <h3 class="text-xl font-bold text-white mb-2">ยุค Generative AI (ปัจจุบัน)</h3>
+                        <p>การมาถึงของ Transformer Model, GPT, และ AI ที่สามารถ "สร้าง" เนื้อหาใหม่ๆ ได้ ทั้งข้อความ ภาพ
+                            และเสียง</p>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="https://www.tableau.com/data-insights/ai/history" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center text-brand-primary hover:text-blue-400 transition-colors">
+                            <span>อ่านประวัติ AI ฉบับเต็มจาก Tableau</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" viewBox="0 0 20 20"
+                                fill="currentColor">
+                                <path fill-rule="evenodd"
+                                    d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 flex justify-center">
+                    <!-- Placeholder for AI History Image -->
+                    <div
+                        class="w-full h-80 bg-gradient-to-tr from-gray-800 to-gray-900 rounded-2xl flex items-center justify-center relative overflow-hidden group">
+                        <div
+                            class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center opacity-50 group-hover:opacity-70 transition-opacity duration-500">
+                        </div>
+                        <span class="relative z-10 text-2xl font-bold">วิวัฒนาการ AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. AI for Education -->
+    <section id="education" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2
+                class="text-4xl font-bold mb-12 text-center text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500">
+                ปัญญาประดิษฐ์เพื่อการเรียนการสอน</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl hover:bg-gray-800 transition-colors">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold mb-3">Personalized Learning</h3>
+                    <p class="text-gray-400">AI ช่วยวิเคราะห์จุดแข็งจุดอ่อนของผู้เรียน
+                        และออกแบบบทเรียนที่เหมาะสมกับรายบุคคล</p>
+                    <a href="https://li.kmutt.ac.th/personalized-learning/" target="_blank" rel="noopener noreferrer"
+                        class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                        อ่านเพิ่มเติมจาก KMUTT <span class="ml-1">→</span>
+                    </a>
+                </div>
+                <div class="glass-card p-8 rounded-2xl hover:bg-gray-800 transition-colors">
+                    <div class="text-4xl mb-4">💡</div>
+                    <h3 class="text-xl font-bold mb-3">Intelligent Tutoring</h3>
+                    <p class="text-gray-400">ระบบติวเตอร์อัจฉริยะที่พร้อมตอบคำถามและให้คำแนะนำนักเรียนตลอด 24 ชั่วโมง
+                    </p>
+                    <a href="https://designclass.org/docs/%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%AA%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                        อ่านเพิ่มเติมจาก Design Class <span class="ml-1">→</span>
+                    </a>
+                </div>
+                <div class="glass-card p-8 rounded-2xl hover:bg-gray-800 transition-colors">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold mb-3">Assessment & Grading</h3>
+                    <p class="text-gray-400">ช่วยครูผู้สอนตรวจข้อสอบและวิเคราะห์ผลการเรียนได้อย่างรวดเร็วและแม่นยำ</p>
+                    <a href="https://li.kmutt.ac.th/learning-assessment/knowledge/" target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                        อ่านเพิ่มเติมจาก KMUTT Assessment <span class="ml-1">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Tools for Classroom -->
+    <section id="tools" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center"> เครื่องมือ AI เพื่อสร้างห้องเรียน</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Tool Card 1 -->
+                <div
+                    class="group relative bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <div class="h-32 bg-blue-600 flex items-center justify-center">
+                        <span class="text-3xl font-bold">ChatGPT</span>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-gray-400 mb-2">ผู้ช่วยอัจฉริยะ</p>
+                        <p class="text-gray-300">ใช้สร้างโจทย์ปัญหา, ระดมสมอง, และช่วยตอบคำถามนักเรียน</p>
+                        <a href="https://www.srisuvit.ac.th/blog/chatgpt-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%86"
+                            target="_blank" rel="noopener noreferrer"
+                            class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                            อ่านเพิ่มเติม <span class="ml-1">→</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Tool Card 2 -->
+                <div
+                    class="group relative bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <div class="h-32 bg-purple-600 flex items-center justify-center">
+                        <span class="text-3xl font-bold">Canva</span>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-gray-400 mb-2">งานดีไซน์</p>
+                        <p class="text-gray-300">Magic Design ช่วยสร้างสไลด์และสื่อการสอนสวยๆ ได้ในไม่กี่คลิก</p>
+                        <a href="https://goonlinethailand.com/blog/online-marketing/how-to-use-canva/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                            อ่านเพิ่มเติม <span class="ml-1">→</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Tool Card 3 -->
+                <div
+                    class="group relative bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <div class="h-32 bg-yellow-600 flex items-center justify-center text-black">
+                        <span class="text-3xl font-bold">Quizizz</span>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-gray-400 mb-2">แบบทดสอบ</p>
+                        <p class="text-gray-300">ใช้ AI สร้างข้อสอบจากเนื้อหาบทเรียนโดยอัตโนมัติ</p>
+                        <a href="https://inskru.com/idea/-Mbl_k4Hmy3Yje2rWFWO/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                            อ่านเพิ่มเติม <span class="ml-1">→</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Tool Card 4 -->
+                <div
+                    class="group relative bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <div class="h-32 bg-red-600 flex items-center justify-center">
+                        <span class="text-3xl font-bold">Curipod</span>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-gray-400 mb-2">Interactive Lesson</p>
+                        <p class="text-gray-300">สร้างสไลด์บทเรียนแบบโต้ตอบได้ทันทีด้วย AI</p>
+                        <a href="https://imprnoom.com/edtechtools/1005/" target="_blank" rel="noopener noreferrer"
+                            class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                            อ่านเพิ่มเติม <span class="ml-1">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Infographics -->
+    <section id="infographics" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center">การนำเสนอด้วยอินโฟกราฟิก</h2>
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+                <div class="w-full md:w-1/2">
+                    <div class="bg-gradient-to-br from-pink-500 to-orange-400 p-1 rounded-2xl">
+                        <div class="bg-black p-6 rounded-xl h-full">
+                            <h3 class="text-2xl font-bold mb-4">Prompt Engineering สำหรับ Infographic</h3>
+                            <ul class="space-y-4 text-gray-300">
+                                <li class="flex items-start"><span class="mr-2 text-green-400">✓</span>
+                                    กำหนดหัวข้อและกลุ่มเป้าหมายให้ชัดเจน</li>
+                                <li class="flex items-start"><span class="mr-2 text-green-400">✓</span> เลือกสไตล์ (เช่น
+                                    Flat design, Isometric, Minimal)</li>
+                                <li class="flex items-start"><span class="mr-2 text-green-400">✓</span>
+                                    ระบุโทนสีที่ต้องการ</li>
+                                <li class="flex items-start"><span class="mr-2 text-green-400">✓</span> ใช้ AI เช่น
+                                    Midjourney หรือ Canva Text-to-Image สร้างองค์ประกอบ</li>
+                            </ul>
+                            <a href="https://www.9experttraining.com/articles/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B8%99%E0%B8%B4%E0%B8%84%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%83%E0%B8%88%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-infographic"
+                                target="_blank" rel="noopener noreferrer"
+                                class="text-brand-accent hover:text-white mt-6 inline-block text-sm transition-colors flex items-center">
+                                อ่านเพิ่มเติมจาก 9Expert <span class="ml-1">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="relative rounded-xl overflow-hidden shadow-2xl shadow-purple-500/20">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
+                            alt="Data Visualization"
+                            class="w-full h-auto opacity-80 hover:opacity-100 transition-opacity">
+                        <div class="absolute bottom-0 left-0 right-0 bg-black/60 p-4">
+                            <p>เปลี่ยนข้อมูลยากๆ ให้เป็นภาพที่เข้าใจง่าย</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 & 6. Lesson Plans & Image Gen -->
+    <section id="lesson-plans" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Lesson Plans -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 flex items-center">
+                        <span class="bg-blue-600 rounded-lg p-2 mr-3 text-2xl">📝</span>
+                        AI เขียนแผนการสอน
+                    </h2>
+                    <p class="text-gray-400 mb-6">ลดเวลาการเตรียมการสอนด้วยการใช้ AI ช่วยร่างโครงสร้างแผนการสอน
+                        วัตถุประสงค์ และกิจกรรมการเรียนรู้</p>
+
+                    <div class="bg-gray-800 p-4 rounded-lg font-mono text-sm text-green-400 mb-4">
+                        > "ช่วยเขียนแผนการสอนวิชาวิทยาศาสตร์ เรื่อง ระบบสุริยะ สำหรับนักเรียนชั้น ป.4 เวลา 1 ชั่วโมง
+                        โดยเน้นกิจกรรม Active Learning"
+                    </div>
+                    <p class="text-sm text-gray-500">ตัวอย่าง Prompt ที่ใช้สั่งงาน AI</p>
+                    <a href="https://ltic.kku.ac.th/ai-%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%AD%E0%B8%99-4-%E0%B8%82%E0%B9%89%E0%B8%AD-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                        อ่านเพิ่มเติมจาก KKU <span class="ml-1">→</span>
+                    </a>
+                </div>
+
+                <!-- Image Gen -->
+                <div id="image-gen">
+                    <h2 class="text-3xl font-bold mb-6 flex items-center">
+                        <span class="bg-purple-600 rounded-lg p-2 mr-3 text-2xl">🎨</span>
+                        สร้างภาพด้วย AI
+                    </h2>
+                    <p class="text-gray-400 mb-6">ปลดปล่อยจินตนาการ สร้างสื่อการสอนที่ไม่ซ้ำใคร
+                        ไม่ต้องกังวลเรื่องลิขสิทธิ์ภาพ (ในบางเงื่อนไข)</p>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="rounded-lg overflow-hidden h-32 bg-gray-700 relative group">
+                            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=400&auto=format&fit=crop"
+                                class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                Sci-Fi</div>
+                        </div>
+                        <div class="rounded-lg overflow-hidden h-32 bg-gray-700 relative group">
+                            <img src="https://images.unsplash.com/photo-1633511090164-b43840ea1607?q=80&w=400&auto=format&fit=crop"
+                                class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                Abstract</div>
+                        </div>
+                    </div>
+                    <a href="https://www.lalapix.com/en/blog/ai-generated" target="_blank" rel="noopener noreferrer"
+                        class="text-brand-accent hover:text-white mt-4 inline-block text-sm transition-colors flex items-center">
+                        อ่านเพิ่มเติมเกี่ยวกับ AI Image Gen <span class="ml-1">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- 7. Quiz Section -->
+    <section id="quiz" class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2
+                class="text-4xl font-bold mb-12 text-center text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-500">
+                แบบทดสอบวัดความรู้</h2>
+
+            <div id="quiz-container"
+                class="glass-card p-8 md:p-12 rounded-2xl min-h-[400px] flex flex-col items-center justify-center text-center">
+                <!-- Start Screen -->
+                <div id="start-screen" class="space-y-6">
+                    <div class="text-6xl mb-4">🎓</div>
+                    <h3 class="text-2xl font-bold">พร้อมทดสอบความรู้หรือไม่?</h3>
+                    <p class="text-gray-400">แบบทดสอบจำนวน 40 ข้อ ครอบคลุมทุกเนื้อหา</p>
+                    <button id="start-btn"
+                        class="bg-brand-primary hover:bg-blue-600 text-white font-bold py-3 px-10 rounded-full text-xl transition-all transform hover:scale-105 shadow-lg shadow-blue-500/30">
+                        เริ่มทำแบบทดสอบ
+                    </button>
+                </div>
+
+                <!-- Quiz Screen -->
+                <div id="quiz-screen" class="hidden w-full">
+                    <div class="flex justify-between items-center mb-6 text-sm text-gray-400">
+                        <span id="question-counter">ข้อที่ 1 / 40</span>
+                        <span id="score-display">คะแนน: 0</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5 mb-8">
+                        <div id="progress-bar" class="bg-brand-accent h-2.5 rounded-full" style="width: 0%"></div>
+                    </div>
+
+                    <h3 id="question-text" class="text-2xl font-bold mb-8">คำถามจะปรากฏที่นี่...</h3>
+
+                    <div id="options-container" class="grid grid-cols-1 gap-4 text-left">
+                        <!-- Options will be injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Result Screen -->
+                <div id="result-screen" class="hidden space-y-6">
+                    <div class="text-6xl mb-4" id="result-icon">🏆</div>
+                    <h3 class="text-3xl font-bold">สรุปผลคะแนน</h3>
+                    <div class="text-5xl font-black text-brand-accent my-4" id="final-score">0 / 40</div>
+                    <p id="result-message" class="text-xl text-gray-300">ยอดเยี่ยมมาก!</p>
+                    <button id="restart-btn"
+                        class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-8 rounded-full text-lg transition-all mt-4">
+                        ทำแบบทดสอบอีกครั้ง
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 py-10 text-center">
+        <p class="text-gray-500">© 2024 Generative AI Digital Education. All rights reserved.</p>
+        <p class="text-gray-600 text-sm mt-2">Created with AI Assistance</p>
+    </footer>
+
+    <script src="js/quiz-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
